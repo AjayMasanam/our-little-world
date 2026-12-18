@@ -1,1 +1,29 @@
-IyBPdXIgTGl0dGxlIFdvcmxkIOKZoQoKQSByb21hbnRpYywgcmVzcG9uc2l2ZSBSZWFjdCB3ZWJzaXRlIHdpdGggc2V2ZW4gZXhwZXJpZW5jZXMgaW4gb25lOgotIE9wZW4gV2hlbiBsZXR0ZXJzCi0gT3VyIHJlbGF0aW9uc2hpcCB0aW1lbGluZSBhbmQgYW5uaXZlcnNhcnkgY291bnRkb3duCi0gQSBwbGF5ZnVsIHF1ZXN0aW9uIC8gc3VycHJpc2UKLSBBIHBob3RvIHNjcmFwYm9vawotIEEgdmlydHVhbCBsb3ZlIHBldAotIDEwMCByZWFzb25zIHRvIGxvdmUgeW91Ci0gQSB2aXJ0dWFsIGRhdGUtbmlnaHQgcGlja2VyCgojIyBSdW4gbG9jYWxseQoxLiBJbnN0YWxsIE5vZGUuanMgKDE4KyByZWNvbW1lbmRlZCkuCjIuIEluIHRoaXMgZm9sZGVyIHJ1biBgbnBtIGluc3RhbGxgCjMuIFJ1biBgbnBtIHJ1biBkZXZgCjQuIE9wZW4gdGhlIGxvY2FsIFVSTCBzaG93biBieSBWaXRlLgoKIyMgRGVwbG95IHRvIFZlcmNlbAoxLiBQdXNoIHRoaXMgZm9sZGVyIHRvIGEgR2l0SHViIHJlcG9zaXRvcnkuCjIuIEluIFZlcmNlbCwgY2hvb3NlICoqQWRkIE5ldyDihpIgUHJvamVjdCoqIGFuZCBpbXBvcnQgdGhlIHJlcG9zaXRvcnkuCjMuIEZyYW1ld29yazogVml0ZS4gQnVpbGQgY29tbWFuZDogYG5wbSBydW4gYnVpbGRgLiBPdXRwdXQgZGlyZWN0b3J5OiBgZGlzdGAuCjQuIERlcGxveS4KCiMjIFBlcnNvbmFsaXNhdGlvbiBhbmQgc3RvcmFnZQpVc2UgdGhlICoqTWFrZSBpdCB5b3VycyoqIGJ1dHRvbiBpbiB0aGUgd2Vic2l0ZSB0byBzZXQgbmFtZXMsIGFubml2ZXJzYXJ5IGRhdGUsIGEgbWVzc2FnZSBhbmQgZmF2b3VyaXRlIHRoaW5ncy4gTW9zdCBzZXR0aW5ncyBhbmQgZW50cmllcyBhcmUgc3RvcmVkIGluIHRoYXQgYnJvd3NlcidzIGxvY2FsIHN0b3JhZ2UuCgoqKkltcG9ydGFudDoqKiBicm93c2VyIGxvY2FsIHN0b3JhZ2UgaXMgZGV2aWNlL2Jyb3dzZXItc3BlY2lmaWMuIFVwbG9hZGVkIHBob3RvcyBhcmUgc3RvcmVkIGFzIGxvY2FsIGRhdGEgaW4gdGhhdCBicm93c2VyLCBub3QgYXV0b21hdGljYWxseSBzeW5jZWQgdG8gYW5vdGhlciBkZXZpY2UuIEZvciBzaGFyZWQgY3Jvc3MtZGV2aWNlIGRhdGEsIGNvbm5lY3QgYSBiYWNrZW5kIHN1Y2ggYXMgU3VwYWJhc2Ugb3IgRmlyZWJhc2UgYmVmb3JlIHB1Ymxpc2hpbmcgcHJpdmF0ZSBtZW1vcmllcy4KCk5vIEFQSSBrZXlzIG9yIGJhY2tlbmQgYXJlIHJlcXVpcmVkIGZvciB0aGUgc3RhcnRlciB2ZXJzaW9uLg==
+# Our Little World ♡
+
+A romantic, responsive React website with seven experiences in one:
+- Open When letters
+- Our relationship timeline and anniversary countdown
+- A playful question / surprise
+- A photo scrapbook
+- A virtual love pet
+- 100 reasons to love you
+- A virtual date-night picker
+
+## Run locally
+1. Install Node.js (18+ recommended).
+2. In this folder run `npm install`
+3. Run `npm run dev`
+4. Open the local URL shown by Vite.
+
+## Deploy to Vercel
+1. Push this folder to a GitHub repository.
+2. In Vercel, choose **Add New → Project** and import the repository.
+3. Framework: Vite. Build command: `npm run build`. Output directory: `dist`.
+4. Deploy.
+
+## Personalisation and storage
+Use the **Make it yours** button in the website to set names, anniversary date, a message and favourite things. Most settings and entries are stored in that browser's local storage.
+
+**Important:** browser local storage is device/browser-specific. Uploaded photos are stored as local data in that browser, not automatically synced to another device. For shared cross-device data, connect a backend such as Supabase or Firebase before publishing private memories.
+
+No API keys or backend are required for the starter version.
