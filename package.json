@@ -1,1 +1,9 @@
-ewogICJuYW1lIjogIm91ci1saXR0bGUtd29ybGQiLAogICJwcml2YXRlIjogdHJ1ZSwKICAidmVyc2lvbiI6ICIxLjAuMCIsCiAgInR5cGUiOiAibW9kdWxlIiwKICAic2NyaXB0cyI6IHsiZGV2IjogInZpdGUiLCAiYnVpbGQiOiAidml0ZSBidWlsZCIsICJwcmV2aWV3IjogInZpdGUgcHJldmlldyJ9LAogICJkZXBlbmRlbmNpZXMiOiB7IkB2aXRlanMvcGx1Z2luLXJlYWN0IjogImxhdGVzdCIsICJ2aXRlIjogImxhdGVzdCIsICJyZWFjdCI6ICJsYXRlc3QiLCAicmVhY3QtZG9tIjogImxhdGVzdCIsICJsdWNpZGUtcmVhY3QiOiAibGF0ZXN0In0sCiAgImRldkRlcGVuZGVuY2llcyI6IHt9Cn0=
+{
+  "name": "our-little-world",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"dev": "vite", "build": "vite build", "preview": "vite preview"},
+  "dependencies": {"@vitejs/plugin-react": "latest", "vite": "latest", "react": "latest", "react-dom": "latest", "lucide-react": "latest"},
+  "devDependencies": {}
+}
