@@ -1,1 +1,4 @@
-bm9kZV9tb2R1bGVzCmRpc3QKLkRTX1N0b3JlCi5lbnY=
+node_modules
+dist
+.DS_Store
+.env
